@@ -1,0 +1,11 @@
+payment:
+  enabled: true
+  timeout-millis: 5000
+  retry-count: 5
+  region: sg
+  client:
+    base-url: https://pay-new.example.com
+
+spring:
+  datasource:
+    url: jdbc:mysql://new-db:3306/pay

@@ -1,0 +1,11 @@
+payment:
+  enabled: false
+  timeout-millis: 3000
+  retry-count: 3
+  region: cn
+  client:
+    base-url: https://pay-old.example.com
+
+spring:
+  datasource:
+    url: jdbc:mysql://old-db:3306/pay

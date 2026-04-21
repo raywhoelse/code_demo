@@ -1,0 +1,24 @@
+server:
+  port: 18080
+
+spring:
+  ai:
+    model:
+      chat: none
+    google:
+      genai:
+        api-key: AIzaSyCt9THO9M6uxVxpu0M0ZiHwktRN2d004Z0
+        chat:
+          enabled: true
+          options:
+            model: gemini-3.1-flash-lite-preview
+            temperature: 0.2
+            response-mime-type: application/json
+
+payment:
+  enabled: true
+  timeout-millis: 3000
+  retry-count: 3
+  region: cn
+  client:
+    base-url: https://pay.example.com
