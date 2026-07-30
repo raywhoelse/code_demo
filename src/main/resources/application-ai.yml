@@ -10,4 +10,4 @@ spring:
           options:
             model: gemini-3.1-flash-lite-preview
             temperature: 0.2
-            response-mime-type: application/json
+            response-mime-type: application/markdown
